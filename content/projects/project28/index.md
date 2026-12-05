@@ -86,8 +86,8 @@ Four routers in the middle showed 100% loss and none of it was real. If hop 5 we
 The same checks on Ubuntu (`ip addr`, `ip neigh`, `ip route`, `ss -tunp`) gave the same picture in different words, plus two details. The Ubuntu server's gateway and the Windows workstation's gateway are on different VLANs with different addresses, but `ip neigh` showed the same MAC address for both: one router with an interface address on each VLAN. And the server's IPv6 link-local address was built from its MAC with EUI-64, with `ff:fe` inserted in the middle and one bit flipped in the first byte:
 
 ```
-MAC:  ::MAC::
-IPv6: IPv6
+MAC:  00:00:5e:00:53:2a
+IPv6: fe80::0200:5eff:fe00:532a
 ```
 
 ## What I'm taking from it
