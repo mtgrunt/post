@@ -1,7 +1,7 @@
 ---
 title: "One Stray Packet: Finding a VLAN Hopping Risk on My Own Desk"
 date: 2026-12-25
-draft: true
+draft: false
 description: "A routine Wireshark capture showed Spanning Tree traffic from my lab VLAN arriving at my everyday workstation. Tracing it led to a switch port that quietly carried every VLAN on the network, a fix that took one setting and a second capture to prove it worked."
 tags: ["VLAN", "VLAN Hopping", "Trunk", "Access Port", "Spanning Tree", "Wireshark", "tshark", "UniFi", "Cisco", "Home Lab", "Blue Team"]
 categories: ["Networking", "Security"]
